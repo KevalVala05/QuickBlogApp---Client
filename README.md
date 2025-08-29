@@ -19,5 +19,5 @@
 
 - **Frontend:** React, Vite, Context API, CSS  
 - **Backend:** Node.js, Express  
-- **AI Integration:** For automatic blog descriptions Gemini  
+- **AI Integration:** For automatic blog descriptions (Google - Gemini AI)  
 - **Deployment:** Vercel  
